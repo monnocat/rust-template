@@ -1,0 +1,6 @@
+# This is a file for configuring cargo-generate.
+# If you created a repository from this template,
+# you can safely delete this file.
+
+[template]
+include = ["Cargo.toml", "LICENSE", "README.md"]
