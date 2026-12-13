@@ -150,5 +150,5 @@ clippy.use_debug = "warn"
 clippy.verbose_file_reads = "warn"
 clippy.wildcard_enum_match_arm = "warn"
 
-# excludes
-clippy.use_self = { level = "allow", priority = -1 }
+# overrides
+clippy.use_self = { level = "allow", priority = 1 }
