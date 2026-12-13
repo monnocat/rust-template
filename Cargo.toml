@@ -23,13 +23,13 @@ panic = "abort"
 [lints]
 rust.missing_docs = "warn"
 
-# clippy groups (except clippy::restriction)
+# Clippy groups (except clippy::restriction)
 clippy.all = "warn"
 clippy.pedantic = "warn"
 clippy.nursery = "warn"
 clippy.cargo = "warn"
 
-# clippy::restriction
+# Explicit clippy::restriction
 clippy.absolute_paths = "warn"
 clippy.alloc_instead_of_core = "warn"
 clippy.allow_attributes = "warn"
@@ -121,7 +121,6 @@ clippy.shadow_reuse = "warn"
 clippy.shadow_same = "warn"
 clippy.shadow_unrelated = "warn"
 clippy.single_call_fn = "warn"
-clippy.single_char_lifetime_names = "warn"
 clippy.std_instead_of_alloc = "warn"
 clippy.std_instead_of_core = "warn"
 clippy.str_to_string = "warn"
@@ -149,5 +148,5 @@ clippy.use_debug = "warn"
 clippy.verbose_file_reads = "warn"
 clippy.wildcard_enum_match_arm = "warn"
 
-# overrides
+# Overrides
 clippy.use_self = { level = "allow", priority = 1 }
